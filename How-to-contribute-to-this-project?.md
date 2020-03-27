@@ -1,0 +1,14 @@
+Thank you for your interest in this project. We trust that you have read the first page of the Wiki and understood what the project is about and what is being aimed at. 
+
+We welcome all contributions to the project. You can primarily contribute to this project in two ways:
+1. Improving the documentation or code or  by adding new features or resolving bug fixes by raising pull requests.
+2. Raising issues whenever you encounter an error. 
+
+Before you raise an issue, please ensure that this has not been raised before or is not in the list of resolved issues. Also ensure that you have followed the instructions outlined in the README. 
+
+Code of conduct
+**NOTE**: We encourage people to engage in constructive and healthy debates that will improve the quality of the code and/or documentation, we do not tolerate abuse of any form(personal, racial, sexual, gender, religious, national). _Please follow the golden rule_: Treat others the way you would want them to treat you. 
+
+### TODO: Add link to DK Code of Conduct
+
+People who don't follow this will not be allowed to participate.
