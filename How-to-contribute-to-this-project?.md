@@ -16,6 +16,7 @@ Use your good judgement when creating an issue. Utilize the title and body when 
 
 **NOTE**: We encourage people to engage in constructive and healthy debates that will improve the quality of the code and/or documentation, we do not tolerate abuse of any form(personal, racial, sexual, gender, religious, national). _Please follow the golden rule_: Treat others the way you would want them to treat you. 
 
-### TODO: Add link to DK Code of Conduct
+### DataKind Bangalore Code of Conduct
+Please familiarize yourselves with the code of conduct. 
+https://docs.google.com/document/d/1KccOxfms-lrpBvV_Jl92Iz0mT9fOkmwzLwtAHNXluL8/edit
 
-People who don't follow this will not be allowed to participate.
