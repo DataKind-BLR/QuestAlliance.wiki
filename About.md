@@ -16,8 +16,8 @@ Quest Alliance is a non-profit organization that equips young people with 21st c
 #### About this project
 MyQuest, which is a youth program would benefit from understanding the region wise trends on the kind of blue collar jobs posted on the portals. Are there any gender preferences across sectors? What kind of skills do these jobs ask for? Any insights we can gather from this data can help in understanding the demand side better, which will help in sharpening the curriculum used by the students from their vocations & trades accordingly.
 
-1) Web scraping from job portals such as https://www.kaam24.com/ https://www.aasaanjobs.com/ https://www.ncs.gov.in/
-2) Raw data has already been pulled from https://www.kaam24.com/ https://www.aasaanjobs.com/ - Insights to be gathered from this
+1) Web scraping from job portals such as https://www.kaam24.com/, https://www.aasaanjobs.com/ and https://www.ncs.gov.in/
+2) Raw data has already been pulled from the aforementioned websites - Insights to be gathered from this
 3) Issues in the existing datasets: No date of posting available.
 4) Open questions: Can we predict how many vacancies or postings across sectors based on historical data? Can we see if there are seasonal trends that may be observed across different sectors? 
 
