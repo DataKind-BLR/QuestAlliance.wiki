@@ -19,7 +19,7 @@ MyQuest, which is a youth program would benefit from understanding the region wi
 1) Web scraping from job portals such as https://www.kaam24.com/ https://www.aasaanjobs.com/ https://www.ncs.gov.in/
 2) Raw data has already been pulled from https://www.kaam24.com/ https://www.aasaanjobs.com/ - Insights to be gathered from this
 3) Issues in the existing datasets: No date of posting available.
-4) Open questions: Can we predict how many vacancies or postings across sectors based on historical data?
+4) Open questions: Can we predict how many vacancies or postings across sectors based on historical data? Can we see if there are seasonal trends that may be observed across different sectors? 
 
 
  
